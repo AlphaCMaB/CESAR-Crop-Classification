@@ -12,7 +12,6 @@ We tested Dynamic World predictions and trained local classifiers using Dynamic 
 ## Repository contents
 
 - `scripts/` — classification experiments and model comparisons.
-- `scripts/labeling/` — scripts for displaying and augmenting crop labels.
 - `data/` — exported Earth Engine datasets.
 - `docs/` — code descriptions, results, and meeting materials.
 
@@ -29,8 +28,6 @@ We tested Dynamic World predictions and trained local classifiers using Dynamic 
 | `06_crop_gtb_cart_comparison.js` | Compares gradient-boosted trees and CART using the original crop labels. |
 | `07_crop_rf_tree_comparison.js` | Evaluates Random Forest across tree counts using the original crop labels and a random 80/20 split. |
 | `08_augmented_crop_classifier_comparison.js` | Compares classifiers using manually augmented crop points. |
-| `labeling/display_original_crop_points.js` | Displays the original crop points and satellite imagery. |
-| `labeling/augment_display_export_paddy_points.js` | Combines existing and manually added paddy points, displays them, and prepares an export. |
 
 ## Data and satellite features
 
