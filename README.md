@@ -13,7 +13,6 @@ We tested Dynamic World predictions and trained local classifiers using Dynamic 
 
 - `scripts/` — classification experiments and model comparisons.
 - `data/` — exported Earth Engine datasets.
-- `docs/` — code descriptions, results, and meeting materials.
 
 ## Scripts
 
