@@ -1,5 +1,3 @@
-# CESAR-Crop-Classification
-
 # CESAR Land Cover and Crop Classification
 
 This repository contains our Google Earth Engine scripts, labeled datasets, and experiment results for land-cover and crop classification in Kaski, Nepal.
